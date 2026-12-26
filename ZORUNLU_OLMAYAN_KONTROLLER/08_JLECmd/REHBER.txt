@@ -1,0 +1,42 @@
+﻿========================================================================
+E08  /  ZORUNLU OLMAYAN KONTROLLER  /  JLECmd
+========================================================================
+Klasör   ZORUNLU_OLMAYAN_KONTROLLER\08_JLECmd
+Amaç     Tek Jump List dosyası
+Z = Zorunlu     E = Zorunlu olmayan ek kontrol
+
+[İNCELEME SINIRI]
+Yalnızca açık izinle ve olayla ilgili kapsamda incele. İzin yoksa dur.
+Tek bulgu, eksik kayıt veya araç hatası tek başına hile kanıtı değildir.
+
+E08   JLECmd  •  2026.11.0
+========================================================================
+Bir uygulama geçmişi ilgili dosya yoluna işaret ediyor mu?
+
+BAŞLATMA
+ZIP’in tamamını çıkar. Bu klasörde JLECmd_Ac.bat dosyasını aç.
+Eric Zimmerman • .NET 10 x64 çalışma zamanı gerekir. Başlatıcı kurulum yapmaz.
+https://dotnet.microsoft.com/download/dotnet/10.0
+Yalnızca açık izinle ilgili veriyi incele. Oluşan CSV kişisel dosya yolları
+içerebilir. Sonuçları paylaşmadan önce gereksiz ayrıntıları ayıkla.
+
+MANUEL KONTROL
+JLECmd, Windows uygulamalarının Jump List kayıtlarını ayrıştırır. Başlatıcı yalnız seçtiğin dosyayı okur.
+
+1. Oyuncunun izin verdiği, olayla ilgili tek bir .automaticDestinations-ms veya .customDestinations-ms dosyasını seç. İlgisiz geçmişi açma. Dosyanın hangi uygulamaya ait olduğu belirsizse incelemeyi durdur.
+
+2. Cikti altındaki yeni E08_ klasöründen CSV’yi E03 ile aç. Uygulama kimliğini, hedef yolunu ve mevcut zaman alanlarını eşleştir.
+
+3. Dosya adı ve konumunu Z10 ya da E06’teki bilgilerle karşılaştır. Bağlantı hedefini açmak veya çalıştırmak gerekmez.
+
+Sınır • Sabitlenmiş, taşınmış veya eski bir öğe listede kalabilir. İlgili dosyanın yüklenmiş olduğunu göstermez. Jump List, bir kişinin başka özel dosyalarına da işaret edebilir.
+
+KAYNAK VE DOĞRULAMA
+Belge   https://github.com/EricZimmerman/JLECmd
+İndirme https://download.ericzimmermanstools.com/net/JLECmd.zip
+ZIP     cb36bda2bb2a254b2b886c4a31dfa481fec20ae41a68a5744a9522dedaef54cd
+EXE     bc0383cd4b5b41556d8c58b0ea7f91eaed90a02f23dc536825e0687c6a1c676e
+Proje   https://github.com/EricZimmerman/JLECmd
+
+Bu araç kendi üreticisinin koşullarına tabidir. Paket içindeki lisansları koru.
+Yetkili incelemesi dışında kullanma. Tek bir işaretten hile kararı çıkarma.

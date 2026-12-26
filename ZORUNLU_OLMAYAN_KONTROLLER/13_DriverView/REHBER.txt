@@ -1,0 +1,40 @@
+﻿========================================================================
+E13  /  ZORUNLU OLMAYAN KONTROLLER  /  DriverView
+========================================================================
+Klasör   ZORUNLU_OLMAYAN_KONTROLLER\13_DriverView
+Amaç     Yüklü sürücüler
+Z = Zorunlu     E = Zorunlu olmayan ek kontrol
+
+[İNCELEME SINIRI]
+Yalnızca açık izinle ve olayla ilgili kapsamda incele. İzin yoksa dur.
+Tek bulgu, eksik kayıt veya araç hatası tek başına hile kanıtı değildir.
+
+E13   DriverView  •  1.51
+========================================================================
+Windows hangi sürücüleri yüklü gösteriyor?
+
+BAŞLATMA
+ZIP’in tamamını çıkar. Bu klasörde DriverView_Ac.bat dosyasını aç.
+NirSoft • Pakette orijinal üç dosya bulunur. Koşullar için readme.txt dosyasına bak.
+
+MANUEL KONTROL
+DriverView, sistemin bildirdiği yüklü sürücüler için ad, şirket, sürüm ve yol bilgisi sunar. Dosya listeleyici ile aynı soruyu yanıtlamaz.
+
+1. Driver Name, Company, File Version ve Filename sütunlarını aç. Tüm kayıtları toplamak yerine inceleme gerekçesiyle ilişkili bileşeni seç.
+
+2. Dosya adını ürün ve yayıncıyla eşleştir. Gerekirse tam yolu kullanarak E15’te dosyayı doğrula.
+
+3. E14’nin Drivers sekmesindeki kayıtla ve varsa ilgili Windows Code Integrity olayıyla karşılaştır.
+
+Sınır • Kurulu, başlangıca kayıtlı ve şu anda yüklü üç farklı durumdur. Üretici alanının boş olması, eski sürüm veya tek başına imza eksikliği hile kanıtı değildir. Bu liste kernel bütünlüğünü veya DMA kullanımını doğrulamaz.
+
+Kaynak notu • DriverView 1.51 için Windows Authenticode imzası görülmedi. Orijinal EXE, yardım dosyası ve readme korunmuştur. Başlatıcı üç dosyanın da SHA-256 değerini doğrular.
+
+KAYNAK VE DOĞRULAMA
+Belge   https://www.nirsoft.net/utils/driverview.html
+İndirme https://www.nirsoft.net/utils/driverview-x64.zip
+ZIP     8998e99e733bf112decf3a9c6954d86787d5a76f8347ffa50caf55cd7df9b4fe
+EXE     863a7072b728dba1bf33d48ca525cbdf87ba463f90d7e93ad3696ce15e3780ec
+
+Bu araç kendi üreticisinin koşullarına tabidir. Paket içindeki lisansları koru.
+Yetkili incelemesi dışında kullanma. Tek bir işaretten hile kararı çıkarma.

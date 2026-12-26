@@ -1,0 +1,42 @@
+﻿========================================================================
+E07  /  ZORUNLU OLMAYAN KONTROLLER  /  AppCompatCacheParser
+========================================================================
+Klasör   ZORUNLU_OLMAYAN_KONTROLLER\07_AppCompatCacheParser
+Amaç     ShimCache kaydı
+Z = Zorunlu     E = Zorunlu olmayan ek kontrol
+
+[İNCELEME SINIRI]
+Yalnızca açık izinle ve olayla ilgili kapsamda incele. İzin yoksa dur.
+Tek bulgu, eksik kayıt veya araç hatası tek başına hile kanıtı değildir.
+
+E07   AppCompatCacheParser  •  2026.11.0
+========================================================================
+Bir uygulama yolu ShimCache kayıtlarında var mı?
+
+BAŞLATMA
+ZIP’in tamamını çıkar. Bu klasörde AppCompatCacheParser_Ac.bat dosyasını aç.
+Eric Zimmerman • .NET 10 x64 çalışma zamanı gerekir. Başlatıcı kurulum yapmaz.
+https://dotnet.microsoft.com/download/dotnet/10.0
+Yalnızca açık izinle ilgili veriyi incele. Oluşan CSV kişisel dosya yolları
+içerebilir. Sonuçları paylaşmadan önce gereksiz ayrıntıları ayıkla.
+
+MANUEL KONTROL
+AppCompatCacheParser Windows uyumluluk önbelleğini okur. E04’teki Amcache ile farklı veri kaynaklarıdır.
+
+1. Tek bir izinli SYSTEM kayıt kovanı kopyası varsa 1’i seç. Elinde yalnız canlı sistem varsa 2 seçeneğinin sistem genelindeki geçmiş yolları içerebileceğini açıkla ve ayrıca izin al. Enter iptal eder.
+
+2. Çıktı Cikti altında zaman damgalı yeni bir E07_ klasörüne yazılır. CSV’yi E03 ile açıp yalnız ilgili uygulama adına ve yola bak. Dosya zamanını çalıştırma saati olarak yorumlama.
+
+3. Olası eşleşmeyi bağımsız çalışma kaydı, E01, Z10 veya maç zamanı ile karşılaştır.
+
+Sınır • Kayıt yalnızca dosya yolu hakkında bağlam verebilir. Başlatma, dosya içeriği veya maçta kullanım ayrıca doğrulanmalıdır. Hata, eksik yetki veya boş CSV temiz sonuç sayılmaz.
+
+KAYNAK VE DOĞRULAMA
+Belge   https://github.com/EricZimmerman/AppCompatCacheParser
+İndirme https://download.ericzimmermanstools.com/net/AppCompatCacheParser.zip
+ZIP     edd05745d3cb42d628a90ed6c04e2cfdf60df4fbf4ed749c07e6dc7039e647e1
+EXE     42d17a59d6385b9b20b482fca80b3fa0ea5ba49678f3cb1c0ea36e1fd749e5db
+Proje   https://github.com/EricZimmerman/AppCompatCacheParser
+
+Bu araç kendi üreticisinin koşullarına tabidir. Paket içindeki lisansları koru.
+Yetkili incelemesi dışında kullanma. Tek bir işaretten hile kararı çıkarma.

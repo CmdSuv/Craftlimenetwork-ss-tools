@@ -1,0 +1,44 @@
+﻿========================================================================
+E15  /  ZORUNLU OLMAYAN KONTROLLER  /  Sigcheck
+========================================================================
+Klasör   ZORUNLU_OLMAYAN_KONTROLLER\15_Sigcheck
+Amaç     Tek dosyanın yayıncısı ve özeti
+Z = Zorunlu     E = Zorunlu olmayan ek kontrol
+
+[İNCELEME SINIRI]
+Yalnızca açık izinle ve olayla ilgili kapsamda incele. İzin yoksa dur.
+Tek bulgu, eksik kayıt veya araç hatası tek başına hile kanıtı değildir.
+
+E15   Sigcheck  •  2.93
+========================================================================
+Şüpheli dosyanın kimliği ve yayıncısı ne?
+
+BAŞLATMA
+ZIP’in tamamını çıkar. Bu klasörde Sigcheck_Ac.bat dosyasını aç.
+Microsoft Sysinternals • Özgün ZIP yerel kullanım için hazır. Eksikse indirme için onay istenir. Dosya özeti ve EXE imzası doğrulanır. Aracın lisans
+penceresini kendin değerlendir. Sonraki açılışlarda yerel kopya kullanılır.
+İndirme engelliyse aynı resmî ZIP’i bu klasöre özgün adıyla koyabilirsin.
+Sürüm değiştiğinde doğrulama başarısız olabilir. Kontrolü atlama.
+https://learn.microsoft.com/en-us/sysinternals/license-faq
+
+MANUEL KONTROL
+Sigcheck tek bir yerel dosyanın sürümünü, özetini ve dijital imza bilgilerini görüntüler.
+
+1. Başlatıcıdan bir EXE, DLL veya SYS seç. Seçilen dosya çalıştırılmaz. İptal edersen işlem sonlanır.
+
+2. Verified, Publisher, ürün sürümü, imza zinciri ve SHA-256 değerini incele. Aynı ürünün aynı sürümünü sağlayıcının güvenilir kopyasıyla karşılaştır.
+
+3. Sonuçları E13’deki yüklü sürücü veya E14’deki başlangıç kaydıyla eşleştir. Gerekliyse yalnız dosya özeti ve bulgunun gerekçesini kaydet.
+
+Sınır • Geçerli imza güvenli kullanım garantisi vermez. Çevrim dışı sertifika doğrulama hatası ile imzasız dosyayı ayır. Başlatıcı VirusTotal sorgusu veya dosya yüklemesi yapmaz. Windows sertifika doğrulaması ağa başvurabilir.
+
+Örnek • Dosya ismi beklenen isim olsa bile iki farklı sürümün özeti farklıdır. Sürümü eşleştirmeden değiştirilmiş dosya sonucu çıkarma.
+
+KAYNAK VE DOĞRULAMA
+Belge   https://learn.microsoft.com/en-us/sysinternals/downloads/sigcheck
+İndirme https://download.sysinternals.com/files/Sigcheck.zip
+ZIP     8756099c1ce3d3f450245c0d4b39aeb5b29309f56bf77f8c18f1469c418abf12
+EXE     f3d671b4bab4714746d0034104363d4f6deef591e979e8e37170803e8960487d
+
+Bu araç kendi üreticisinin koşullarına tabidir. Paket içindeki lisansları koru.
+Yetkili incelemesi dışında kullanma. Tek bir işaretten hile kararı çıkarma.

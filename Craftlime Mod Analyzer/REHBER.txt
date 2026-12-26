@@ -1,0 +1,73 @@
+﻿========================================================================
+ModAnalyzer  /  ANA DIZIN  /  CraftlimeModAnalyzer 2.3.0
+========================================================================
+Klasör   Craftlime Mod Analyzer
+Amaç     Ana dizin • JAR, DLL ve mod incelemesi
+Z = Zorunlu     E = Zorunlu olmayan ek kontrol
+
+[İNCELEME SINIRI]
+Yalnızca açık izinle ve olayla ilgili kapsamda incele. İzin yoksa dur.
+Tek bulgu, eksik kayıt veya araç hatası tek başına hile kanıtı değildir.
+
+CRAFTLIME MOD ANALYZER • v2.3.0
+Minecraft modları ve Windows DLL dosyalarının statik incelemesi
+=======================================================================
+
+LİSANS
+Copyright (c) 2026 Omar Yiğitcan Mengü
+Bu araç yalnızca ticari olmayan kişisel kullanım ve yetkili Craftlime
+Network operasyonları içindir. Başka sunucularda kullanılamaz.
+Aynı klasördeki özgün LICENSE dosyası aracın ayrılmaz parçasıdır.
+Bu yerel paketi herkese açık olarak paylaşmayın.
+
+NE ZAMAN KULLANILIR?
+Z03 Everything ile bulunan veya oyuncunun açık izniyle seçilen bir mod,
+mods klasörü ya da DLL dosyasının içeriğini incelemek için kullanılır.
+Mod incelemesi için diğer araçları açman gerekmez.
+
+KULLANIM
+1. ZIP'i tamamen çıkarın. Windows'ta CraftlimeModAnalyzer.exe dosyasını
+   açın. Proje belgeleri JAR incelemesi için Java 17 veya 21 öneriyor.
+2. Yalnız gerekli .jar, .dll veya etkin profilin mods klasörünü seçin.
+   İncelemek istediğiniz dosyaları çalıştırmayın.
+3. Modrinth sorguları dosya özeti kullanır. Haricî yapay zekâ hizmetleri
+   analiz verilerini cihaz dışına gönderebilir. İzin ve veri kapsamını
+   doğrulamadan hassas içeriği haricî hizmetlere iletmeyin.
+4. Mod kimliği, sürüm, dosya özeti, iç JAR'lar, Mixin hedefleri ve
+   inceleme kapsamı uyarılarını kontrol edin. DLL dosyalarında yerel
+   kod ve JNI bulgularını bağlam içinde değerlendirin.
+5. Gerekirse raporu uygulamadan dışa aktarın. Bu paketin Cikti dizinine
+   otomatik aktarım yoktur. Raporları ayrı oturumlarda saklayın.
+
+KARAR SINIRLARI
+Modrinth eşleşmesi dağıtım sürümünün tanınmasına yardımcı olur.
+Sunucuda bir moda izin verilip verilmediğini sunucu kuralları belirler.
+Bulgu veren dosyanın maç sırasında yüklendiğini ayrıca doğrulayın.
+Statik dosya analizi canlı RAM, kernel, DMA veya maç davranışını ölçmez.
+Eksik analiz, temiz sonuç anlamına gelmez.
+
+SÜRÜM DOĞRULAMASI
+EXE, CmdSuv/CraftlimeModAnalyzer 2.3.0 kaynaklarından yerelde derlendi.
+SHA-256  95d56646c9ff5759c36f7177e5748c8d0580eed379aae13714239698feda3713
+Sürümün release-manifest.json ve release-manifest.sig
+dosyaları bu klasördedir. Manifestin Ed25519 imzası doğrulandı.
+EXE'de Windows Authenticode imzası yoktur.
+
+2.3.0 • YAPAY ZEKÂ AYARI
+Bu sürümün içinde ortak bir Gemini API anahtarı yoktur.
+Statik analiz için yapay zekâ anahtarı gerekmez. Yetkili girişi gerekir.
+Yapay zekâ kullanacaksanız kendi güvenilir Windows hesabınızda
+Kimlik Bilgisi Yöneticisi → Windows Kimlik Bilgileri → Genel kimlik
+bilgisi ekle yolunu kullanın.
+Adres          CraftlimeModAnalyzer/Gemini
+Kullanıcı adı  Gemini
+Parola         Kendi Gemini API anahtarınız
+Uygulamayı yeniden açın. Ortak anahtarı veya kendi anahtarınızı
+oyuncunun bilgisayarına kaydetmeyin. Bu derlemede Gateway kapalıdır.
+Önceki sürümde gömülü anahtar varsa sağlayıcı tarafında ayrıca yenileyin.
+
+[ÖRNEK DEĞERLENDİRME]
+Modrinth sürümü eşleşse bile sunucunun izin verdiği mod listesini kontrol et.
+Bilinmeyen özet veya Mixin tek başına ihlal anlamına gelmez. Aynı sürümün
+özgün dosyasıyla ve etkin oyun profiliyle karşılaştır. Yapay zekâ incelemesi
+yapılmadıysa bunu rapora yaz. Dosyayı oyuncu hesabında çalıştırma.

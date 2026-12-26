@@ -1,0 +1,44 @@
+﻿========================================================================
+E11  /  ZORUNLU OLMAYAN KONTROLLER  /  Process Monitor
+========================================================================
+Klasör   ZORUNLU_OLMAYAN_KONTROLLER\11_ProcessMonitor
+Amaç     İzinli kısa olay kaydı
+Z = Zorunlu     E = Zorunlu olmayan ek kontrol
+
+[İNCELEME SINIRI]
+Yalnızca açık izinle ve olayla ilgili kapsamda incele. İzin yoksa dur.
+Tek bulgu, eksik kayıt veya araç hatası tek başına hile kanıtı değildir.
+
+E11   Process Monitor  •  4.21
+========================================================================
+Seçili süreç kontrol sırasında hangi işlemleri yapıyor?
+
+BAŞLATMA
+ZIP’in tamamını çıkar. Bu klasörde ProcessMonitor_Ac.bat dosyasını aç.
+Microsoft Sysinternals • Özgün ZIP yerel kullanım için hazır. Eksikse indirme için onay istenir. Dosya özeti ve EXE imzası doğrulanır. Aracın lisans
+penceresini kendin değerlendir. Sonraki açılışlarda yerel kopya kullanılır.
+İndirme engelliyse aynı resmî ZIP’i bu klasöre özgün adıyla koyabilirsin.
+Sürüm değiştiğinde doğrulama başarısız olabilir. Kontrolü atlama.
+https://learn.microsoft.com/en-us/sysinternals/license-faq
+
+MANUEL KONTROL
+Process Monitor canlı dosya sistemi, kayıt defteri ve işlem olaylarını gösterir. Geçmişe dönük izleme sağlamaz. Windows yönetici izni isteyebilir ve geçici izleme sürücüsü yükleyebilir.
+
+1. Başlamadan önce inceleme amacını anlat. Açılışta kayıt başlayabilir. Ctrl+E ile durdur ve Ctrl+X ile ilk olayları temizle.
+
+2. Filter menüsünden yalnızca doğrulanmış oyun PID’sini dahil et. Görüntü filtresi tek başına veri toplamayı sınırlandırmaz. Kapsam dışındaki verileri saklamamak için Drop Filtered Events seçeneğini kontrol et. Kapsamı sınırlayamıyorsan kayda geçme.
+
+3. İzin verilen kısa eylem sırasında Ctrl+E ile kaydı başlat, aynı tuşla durdur. Time, Operation, Path ve Result alanlarını karşılaştır. İşin bitince uygulamayı kapat.
+
+Sınır • NAME NOT FOUND ve ACCESS DENIED kayıtları normal yazılımlarda da oluşur. Boot Logging açma, bütün sistem kaydını kaydetme. Bu araç yalnızca gözlem penceresini kapsar.
+
+Bağlantı • İlgili bir dosyanın kimliği için E15’e, JAR veya DLL içeriği için ModAnalyzer’e geç.
+
+KAYNAK VE DOĞRULAMA
+Belge   https://learn.microsoft.com/en-us/sysinternals/downloads/procmon
+İndirme https://download.sysinternals.com/files/ProcessMonitor.zip
+ZIP     f4156a80f127f65d40decdcedc7c50720f7bdbc9f81dce34e3a2f8d9737b561f
+EXE     29d4969de9fe274c1b89147612ecf7cf1df5e5ee3cb54daad6641fa9a64ff54f
+
+Bu araç kendi üreticisinin koşullarına tabidir. Paket içindeki lisansları koru.
+Yetkili incelemesi dışında kullanma. Tek bir işaretten hile kararı çıkarma.

@@ -1,0 +1,45 @@
+﻿========================================================================
+E09  /  ZORUNLU OLMAYAN KONTROLLER  /  VisualVM
+========================================================================
+Klasör   ZORUNLU_OLMAYAN_KONTROLLER\09_VisualVM
+Amaç     Canlı Java oturumu
+Z = Zorunlu     E = Zorunlu olmayan ek kontrol
+
+[İNCELEME SINIRI]
+Yalnızca açık izinle ve olayla ilgili kapsamda incele. İzin yoksa dur.
+Tek bulgu, eksik kayıt veya araç hatası tek başına hile kanıtı değildir.
+
+E09   VisualVM  •  2.2.2
+========================================================================
+Minecraft çalışırken Java tarafında hangi iş parçacıkları etkin?
+
+BAŞLATMA
+ZIP’in tamamını çıkar. Bu klasörde VisualVM_Ac.bat dosyasını aç.
+Java • Özgün ZIP pakete dahil. Başlatıcı arşivi doğrular ve ilk kullanımda
+%LOCALAPPDATA%\Craftlime\Java dizinine açar. x64 JDK 21 önerilir. Paket JDK kurmaz. Algılama 17–26
+aralığını kapsar. JAVA_HOME bir JDK dizinini göstermelidir.
+https://adoptium.net/temurin/releases/?version=21
+Yol hatası alırsan ZIP’i C:\SS gibi kısa, yazılabilir bir dizine çıkar.
+
+MANUEL KONTROL
+VisualVM, çalışan JVM’leri ve bunların iş parçacıklarını gösterir. Dosya üzerinde çalışan ModAnalyzer’i tamamlar.
+
+1. Oyuncunun izniyle oyun açıkken başlat. Applications > Local listesindeki uygulamayı doğru işlem kimliğiyle eşleştir. Birden çok javaw.exe varsa başlatıcıyla oyunu karıştırma.
+
+2. Monitor ve Threads sekmelerinde kısa bir gözlem yap. Oyun menüsü ve aynı oyun içi eylem sırasındaki değişimi karşılaştır.
+
+3. Uyumlu JVM’de gerekirse Sampler > CPU ile kısa bir örnek al, ardından Stop ile durdur. İncelemeyi ilgili oyun paketi ve zaman aralığıyla sınırla.
+
+Sınır • Örnekleme kısa olayları kaçırabilir. Mixin adı, yoğun CPU, JIT veya yeni bir thread kendi başına ihlal göstermez. JVM görünmüyorsa kullanıcı oturumunu ve sürüm uyumunu kontrol et. Heap dökümü alma, erişim kısıtlamasını kaldırma.
+
+Bağlantı • Önce ModAnalyzer ile modun kimliğini doğrula. Kayıtlı zaman çizelgesi gerekiyorsa E10’ye geç.
+
+KAYNAK VE DOĞRULAMA
+Belge   https://visualvm.github.io/download.html
+İndirme https://github.com/oracle/visualvm/releases/download/2.2.2/visualvm_222.zip
+ZIP     5c234f3b241b9d6c33ed4223f86fbf53604da19253884d6eaec28f8b50d1e0b1
+EXE     c96cc328bc72839385400f6bfacdf05e70dc9521c1835c1d7ae53ff8466721bf
+Proje   https://github.com/oracle/visualvm/tree/2.2.2
+
+Bu araç kendi üreticisinin koşullarına tabidir. Paket içindeki lisansları koru.
+Yetkili incelemesi dışında kullanma. Tek bir işaretten hile kararı çıkarma.

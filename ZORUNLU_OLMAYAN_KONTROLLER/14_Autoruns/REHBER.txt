@@ -1,0 +1,44 @@
+﻿========================================================================
+E14  /  ZORUNLU OLMAYAN KONTROLLER  /  Autoruns
+========================================================================
+Klasör   ZORUNLU_OLMAYAN_KONTROLLER\14_Autoruns
+Amaç     Başlangıç girdileri
+Z = Zorunlu     E = Zorunlu olmayan ek kontrol
+
+[İNCELEME SINIRI]
+Yalnızca açık izinle ve olayla ilgili kapsamda incele. İzin yoksa dur.
+Tek bulgu, eksik kayıt veya araç hatası tek başına hile kanıtı değildir.
+
+E14   Autoruns  •  14.31
+========================================================================
+Bir bileşen açılışta çalışacak şekilde kayıtlı mı?
+
+BAŞLATMA
+ZIP’in tamamını çıkar. Bu klasörde Autoruns_Ac.bat dosyasını aç.
+Microsoft Sysinternals • Özgün ZIP yerel kullanım için hazır. Eksikse indirme için onay istenir. Dosya özeti ve EXE imzası doğrulanır. Aracın lisans
+penceresini kendin değerlendir. Sonraki açılışlarda yerel kopya kullanılır.
+İndirme engelliyse aynı resmî ZIP’i bu klasöre özgün adıyla koyabilirsin.
+Sürüm değiştiğinde doğrulama başarısız olabilir. Kontrolü atlama.
+https://learn.microsoft.com/en-us/sysinternals/license-faq
+
+MANUEL KONTROL
+Autoruns Windows başlangıç kayıtlarını bir araya getirir. Programı yalnız görüntülemek için kullan.
+
+1. Liste tamamlandığında önce E13 veya Z04’daki dosya adına göre ara.
+
+2. İlgili kaydın Logon, Scheduled Tasks, Services veya Drivers sekmesini, Image Path ve Publisher alanlarını karşılaştır.
+
+3. Yalnız gerekli dosyayı E15 ile doğrula. Olay zamanında çalışıp çalışmadığı için E01 veya mevcut günlüklerle ilişki ara.
+
+Sınır • Başlangıç kaydı aynı maçta çalışıldığını ispatlamaz. “File not found” eski bir güncellemenin artığı olabilir. Kutuları işaretleme veya kaldırma, kayıt silme, çevrim içi örnek gönderme özelliklerini kullanma.
+
+Örnek • Hizmet kaydı var ama sürücü E13’de yoksa kaydı “başlangıç girdisi mevcut, yükleme doğrulanmadı” olarak yaz.
+
+KAYNAK VE DOĞRULAMA
+Belge   https://learn.microsoft.com/en-us/sysinternals/downloads/autoruns
+İndirme https://download.sysinternals.com/files/Autoruns.zip
+ZIP     986a89d58b44018deac4ea960575dc3a2b895b790e2c181219748898543455ad
+EXE     5602341a829b443ed997e1cc39b0cb8e8e66863dc706a7ebcaf981bbd64bb8db
+
+Bu araç kendi üreticisinin koşullarına tabidir. Paket içindeki lisansları koru.
+Yetkili incelemesi dışında kullanma. Tek bir işaretten hile kararı çıkarma.

@@ -1,0 +1,45 @@
+﻿========================================================================
+E10  /  ZORUNLU OLMAYAN KONTROLLER  /  JDK Mission Control
+========================================================================
+Klasör   ZORUNLU_OLMAYAN_KONTROLLER\10_JDK_Mission_Control
+Amaç     Java Flight Recorder kayıtları
+Z = Zorunlu     E = Zorunlu olmayan ek kontrol
+
+[İNCELEME SINIRI]
+Yalnızca açık izinle ve olayla ilgili kapsamda incele. İzin yoksa dur.
+Tek bulgu, eksik kayıt veya araç hatası tek başına hile kanıtı değildir.
+
+E10   JDK Mission Control  •  9.1.2
+========================================================================
+Belirli bir zaman aralığında JVM’de ne olmuş?
+
+BAŞLATMA
+ZIP’in tamamını çıkar. Bu klasörde JDK_Mission_Control_Ac.bat dosyasını aç.
+Java • Özgün ZIP pakete dahil. Başlatıcı arşivi doğrular ve ilk kullanımda
+%LOCALAPPDATA%\Craftlime\Java dizinine açar. x64 JDK 21 önerilir. Paket JDK kurmaz. Algılama 17–26
+aralığını kapsar. JAVA_HOME bir JDK dizinini göstermelidir.
+https://adoptium.net/temurin/releases/?version=21
+Yol hatası alırsan ZIP’i C:\SS gibi kısa, yazılabilir bir dizine çıkar.
+
+MANUEL KONTROL
+JDK Mission Control, Java Flight Recorder kayıtlarını zaman aralığına göre incelemek için kullanılır. Önceden oluşmuş ve incelemeye izin verilmiş bir .jfr dosyasıyla çalışmak en dar kapsamlı seçenektir.
+
+1. File > Open File ile ilgili .jfr dosyasını aç. Kayıt başlangıcını, saat dilimini ve maç penceresini eşleştir.
+
+2. Zaman çizelgesinde yalnızca ilgili bölümü seç. Kaydın içerdiği iş parçacığı ve yöntem örneklerini incele. Mod adı ve sınıfın hangi kütüphaneye ait olduğunu ModAnalyzer ile kontrol et.
+
+3. Mevcut kayıt yoksa ve açık izin verilmişse JVM Browser içinden doğru oyun süreci için kısa, süreli bir Flight Recording başlat. Oyun performansı etkilenirse durdur.
+
+Sınır • Maçtan sonra başlatılan kayıt geçmişi getirmez. Bazı olay tipleri o kayıt profilinde kapalı olabilir. Kayıt içinde makine ve uygulama verileri bulunabilir. Yetkisiz kopya alma.
+
+Bağlantı • E09 anlık gözlem, E10 kaydedilmiş zaman aralığı, ModAnalyzer disk üzerindeki dosya için kullanılır.
+
+KAYNAK VE DOĞRULAMA
+Belge   https://adoptium.net/jmc/
+İndirme https://github.com/adoptium/jmc-build/releases/download/9.1.2/org.openjdk.jmc-9.1.2-win32.win32.x86_64.zip
+ZIP     d901afb52131ecea5851f3171d3be3930177b7b6a8e0edc28e17f04efcf41fa5
+EXE     6bbab306bd111b013b2c9b9841e7b0e9fec98c0f1884d1ed2ad68081a8fc33ce
+Proje   https://github.com/adoptium/jmc-build/releases/tag/9.1.2
+
+Bu araç kendi üreticisinin koşullarına tabidir. Paket içindeki lisansları koru.
+Yetkili incelemesi dışında kullanma. Tek bir işaretten hile kararı çıkarma.

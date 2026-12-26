@@ -1,0 +1,77 @@
+ÖZEL KULLANIM VE TELİF HAKKI LİSANSI (CRAFTLIME NETWORK İÇİN)
+(PROPRIETARY PERSONAL & CRAFTLIME NETWORK LICENSE)
+
+Copyright (c) 2026 Omar Yiğitcan Mengü
+Tüm hakları saklıdır. / All rights reserved.
+
+================================================================================
+TÜRKÇE LİSANS KOŞULLARI (BAĞLAYICI METİN)
+================================================================================
+
+Bu yazılım ("Craftlime AI Mod Analiz" / "CraftlimeModAnalyzer"), tüm kaynak kodları,
+imza veritabanları, arayüz bileşenleri, derleme betikleri, ikili dosyalar ve
+dokümantasyonuyla birlikte ("Yazılım") yalnızca Omar Yiğitcan Mengü tarafından,
+Craftlime Network için özel olarak geliştirilmiştir. Yazılımın tüm telif ve
+fikri mülkiyet hakları münhasıran Omar Yiğitcan Mengü'ye aittir.
+
+Yazılımı indirerek, görüntüleyerek, derleyerek veya çalıştırarak aşağıdaki
+koşulları koşulsuz kabul etmiş sayılırsınız:
+
+1. İZİN VERİLEN KULLANIM (KİŞİSEL VE CRAFTLIME NETWORK)
+   - Yazılım yalnızca:
+     (a) Bireysel / kişisel, ticari olmayan amaçlarla kendi bilgisayarınızda
+         mod incelemesi yapmak için, ve
+     (b) Craftlime Network'ün resmi sunucu operasyonları ve yetkilendirdiği
+         personel tarafından
+     kullanılabilir.
+
+2. DEĞİŞTİRİLEMEZ (TÜREV ESER YASAĞI)
+   - Yazılımın kaynak kodları, derlenmiş dosyaları, kullanıcı arayüzü, logosu,
+     marka/proje adı, imza yapısı veya herhangi bir bölümü değiştirilemez,
+     uyarlanamaz, tersine mühendislik ile yeniden markalanamaz ve bu yazılıma
+     dayalı türev eser oluşturulamaz.
+
+3. LİSANS VE TELİF BİLDİRİMİ ÇIKARILAMAZ (KALMAK ZORUNDADIR)
+   - Bu lisans dosyası (`LICENSE`), telif hakkı sahibi ve geliştirici bilgisi
+     ("Omar Yiğitcan Mengü") ve projeye ait aidiyet bildirimleri hiçbir
+     koşul altında silinemez, çıkarılamaz, gizlenemez veya değiştirilemez.
+   - Yazılımın herhangi bir kopyasında, derlemesinde veya paylaşımında bu
+     lisans metni eksiksiz olarak kalmak zorundadır.
+
+4. BAŞKA SUNUCULAR VE TİCARİ KULLANIM KESİNLİKLE YASAKTIR
+   - Yazılım, Craftlime Network dışındaki hiçbir Minecraft sunucusu, oyun
+     sunucusu, topluluk, şirket, organizasyon veya yetkili ekibi tarafından
+     (ücretsiz veya ücretli, doğrudan veya dolaylı) KULLANILAMAZ.
+   - Yazılımın satılması, kiralanması, ücretli hizmet/SaaS/bot olarak
+     sunulması, ticari amaçla kullanılması veya başka bir sunucu adına
+     yeniden dağıtılması kesinlikle yasaktır.
+
+5. SORUMLULUK REDDİ
+   - Yazılım, açık veya zımni hiçbir garanti verilmeksizin "OLDUĞU GİBİ"
+     ("AS IS") sunulmaktadır. Kullanımdan doğabilecek doğrudan veya dolaylı
+     zararlardan geliştirici ve telif hakkı sahibi (Omar Yiğitcan Mengü)
+     sorumlu tutulamaz.
+
+6. İHLAL VE FESİH
+   - Bu lisansın herhangi bir maddesinin ihlali hâlinde kullanım hakkınız
+     otomatik olarak sona erer ve tüm kopyaları derhal silmeniz gerekir.
+
+================================================================================
+ENGLISH SUMMARY (FOR REFERENCE)
+================================================================================
+
+This Software ("CraftlimeModAnalyzer") was developed solely by
+Omar Yiğitcan Mengü, specifically for Craftlime Network. All copyright and
+intellectual property rights belong exclusively to Omar Yiğitcan Mengü.
+
+- PERMITTED USE: Strictly limited to personal, non-commercial individual use
+  and official Craftlime Network operations.
+- NO MODIFICATIONS: You may NOT modify, alter, rebrand, or create derivative
+  works from the source code, binaries, UI, or documentation.
+- MANDATORY LICENSE RETENTION: This LICENSE file and the copyright notice
+  ("Copyright (c) 2026 Omar Yiğitcan Mengü") MUST remain intact in all copies
+  and distributions under all circumstances and may NEVER be removed.
+- NO COMMERCIAL USE & NO OTHER SERVERS: Any commercial use, resale, paid
+  hosting/service, or use by any other Minecraft server, network, community,
+  or organization outside Craftlime Network is strictly prohibited.
+- NO WARRANTY: The Software is provided "AS IS", without warranty of any kind.

@@ -1,0 +1,57 @@
+﻿========================================================================
+Z09  /  ZORUNLU KONTROLLER  /  LastActivityView
+========================================================================
+Klasör   ZORUNLU_KONTROLLER\09_LastActivityView
+Amaç     Olay zaman çizelgesi
+Z = Zorunlu     E = Zorunlu olmayan ek kontrol
+
+[İNCELEME SINIRI]
+Yalnızca açık izinle ve olayla ilgili kapsamda incele. İzin yoksa dur.
+Tek bulgu, eksik kayıt veya araç hatası tek başına hile kanıtı değildir.
+Özel kayıtları açma, geçmişin tamamını dışa aktarma. Yalnızca ilgili
+zaman aralığını ve dosya adıyla eşleşen olayı değerlendir.
+
+========================================================================
+Z09. COMPUTER ACTIVITY VIEW / LASTACTIVITYVIEW (KRONOLOJİK İŞLEM GEÇMİŞİ)
+SEVİYE: ORTA (KRONOLOJİK AKTİVİTE ÖZETİ)
+========================================================================
+KONUMU:
+- ZORUNLU_KONTROLLER\09_LastActivityView\LastActivityView.exe
+
+[NE İŞE YARAR?]
+Windows'un farklı yerlerindeki izleri (Prefetch, Registry, Open/Save
+diyalogları, Shellbags, Event Log vb.) tek bir zaman çizelgesinde toplar.
+Oyuncunun dakika dakika ne yaptığını (hangi klasöre girdi, hangi .exe'yi
+açtı, ne zaman bilgisayar kapandı/uykuya geçti, hangi program çöktü)
+en hızlı genel bakış olarak gösterir.
+
+[ADIM ADIM KULLANIM]
+1. LastActivityView.exe'ye SAĞ TIKLA -> "Yönetici olarak çalıştır".
+2. "Action Time" sütunu varsayılan olarak en yeniden eskiye sıralıdır.
+3. Ctrl + F ile arama yapabilirsin (ör. .exe, .jar, Downloads, Temp,
+   cmd, powershell, cleaner, usb).
+4. Özellikle şu olay türlerine ("Description" sütunu) dikkat et:
+   - "Run .EXE file"        : Çalıştırılan programlar
+   - "Open file or folder"  : Açılan klasör ve dosyalar
+   - "Select file in open/save dialog" : Bir hile enjektörü veya launcher
+     üzerinden dosya seçildiyse burada dosya yolu görünür!
+   - "Software Crash"       : Hile veya enjektör çöktüyse adı düşer.
+   - "System Started / Shutdown" : SS öncesi restart atılmış mı görünür.
+
+[İPUCU]
+- Hızlı ön tarama için mükemmeldir; burada şüpheli bir saat veya dosya
+  gördüğünde MFTECmd, Amcache ve Journal-Tool ile derinleştirirsin.
+
+========================================================================
+LİSANS VE TELİF BİLDİRİMİ (DOSYADAN ÇIKARILAMAZ)
+------------------------------------------------------------------------
+Telif  : (c) 2026 Omar Yiğitcan Mengü & CraftlimeNetwork
+Yazar  : Omar Yiğitcan Mengü & CraftlimeNetwork
+GitHub : https://github.com/CmdSuv
+
+- KULLANILABİLİR : Kişisel, eğitim ve SS kontrol amaçlı ücretsiz kullanılabilir.
+- DEĞİŞTİRİLEMEZ : İçerik değiştirilemez, düzenlenemez, sahiplenilemez.
+- SATILAMAZ      : Ticari amaçla kullanılamaz, ücretli satılamaz.
+- ZORUNLU ŞART   : Bu lisans bildirimi ne olursa olsun dosyadan
+                   çıkarılamaz; dosya içinde eksiksiz kalmak zorundadır.
+========================================================================

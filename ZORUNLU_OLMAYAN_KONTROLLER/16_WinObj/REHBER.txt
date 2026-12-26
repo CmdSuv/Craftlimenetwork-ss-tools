@@ -1,0 +1,42 @@
+﻿========================================================================
+E16  /  ZORUNLU OLMAYAN KONTROLLER  /  WinObj
+========================================================================
+Klasör   ZORUNLU_OLMAYAN_KONTROLLER\16_WinObj
+Amaç     Windows nesne adları
+Z = Zorunlu     E = Zorunlu olmayan ek kontrol
+
+[İNCELEME SINIRI]
+Yalnızca açık izinle ve olayla ilgili kapsamda incele. İzin yoksa dur.
+Tek bulgu, eksik kayıt veya araç hatası tek başına hile kanıtı değildir.
+
+E16   WinObj  •  3.14
+========================================================================
+Windows nesne adları mevcut sürücü bulgusuyla uyuşuyor mu?
+
+BAŞLATMA
+ZIP’in tamamını çıkar. Bu klasörde WinObj_Ac.bat dosyasını aç.
+Microsoft Sysinternals • Özgün ZIP yerel kullanım için hazır. Eksikse indirme için onay istenir. Dosya özeti ve EXE imzası doğrulanır. Aracın lisans
+penceresini kendin değerlendir. Sonraki açılışlarda yerel kopya kullanılır.
+İndirme engelliyse aynı resmî ZIP’i bu klasöre özgün adıyla koyabilirsin.
+Sürüm değiştiğinde doğrulama başarısız olabilir. Kontrolü atlama.
+https://learn.microsoft.com/en-us/sysinternals/license-faq
+
+MANUEL KONTROL
+WinObj Windows Object Manager ad alanını gösterir. Yalnız önceden belirlenmiş bir bileşenle ilgili teknik soru varsa kullan.
+
+1. E13’de belirlediğin sürücü adını ve üreticiyi not et.
+
+2. Driver veya Device altındaki ilişkili kaydın adını ve türünü karşılaştır. İzinleri değiştirme veya başka işlem yapma.
+
+3. Ait olduğu bileşeni belirleyebiliyorsan E15 ile dosya kimliğini doğrula. Eşleşme kurulamıyorsa doğrulanamadı olarak kaydet.
+
+Sınır • Her nesne bir dosyaya bire bir karşılık gelmez. Erişim reddi veya yabancı bir nesne adı hileyi kanıtlamaz. Çekirdek güvenilirliğini ve DMA kullanımını bağımsız doğrulayamaz.
+
+KAYNAK VE DOĞRULAMA
+Belge   https://learn.microsoft.com/en-us/sysinternals/downloads/winobj
+İndirme https://download.sysinternals.com/files/WinObj.zip
+ZIP     585c75e0c2fb82fc43d8b986deac305fa3711db8d5f369dd874b66e721e6f5b3
+EXE     e2a2a818ab71c388fa2e4d4af6a1abbeb32c9fcbaa22ec7e7c0cc8a044639662
+
+Bu araç kendi üreticisinin koşullarına tabidir. Paket içindeki lisansları koru.
+Yetkili incelemesi dışında kullanma. Tek bir işaretten hile kararı çıkarma.

@@ -1,0 +1,42 @@
+﻿========================================================================
+E12  /  ZORUNLU OLMAYAN KONTROLLER  /  VMMap
+========================================================================
+Klasör   ZORUNLU_OLMAYAN_KONTROLLER\12_VMMap
+Amaç     Süreç bellek haritası
+Z = Zorunlu     E = Zorunlu olmayan ek kontrol
+
+[İNCELEME SINIRI]
+Yalnızca açık izinle ve olayla ilgili kapsamda incele. İzin yoksa dur.
+Tek bulgu, eksik kayıt veya araç hatası tek başına hile kanıtı değildir.
+
+E12   VMMap  •  3.4
+========================================================================
+Şüpheli bellek bulgusu hangi bellek türünde?
+
+BAŞLATMA
+ZIP’in tamamını çıkar. Bu klasörde VMMap_Ac.bat dosyasını aç.
+Microsoft Sysinternals • Özgün ZIP yerel kullanım için hazır. Eksikse indirme için onay istenir. Dosya özeti ve EXE imzası doğrulanır. Aracın lisans
+penceresini kendin değerlendir. Sonraki açılışlarda yerel kopya kullanılır.
+İndirme engelliyse aynı resmî ZIP’i bu klasöre özgün adıyla koyabilirsin.
+Sürüm değiştiğinde doğrulama başarısız olabilir. Kontrolü atlama.
+https://learn.microsoft.com/en-us/sysinternals/license-faq
+
+MANUEL KONTROL
+VMMap, tek bir sürecin sanal bellek tahsislerini ve fiziksel bellekteki çalışma kümesini ayrıntılandırır.
+
+1. Z04 veya Z05’de incelenmiş doğru süreç kimliğini seç. Süreç yeniden başladıysa eski kayıtla aynı kabul etme.
+
+2. Image, Mapped File, Private Data ve Heap alanlarını karşılaştır. Varsa bulgunun adres aralığını ve ilişkili dosya adını kontrol et.
+
+3. Aynı sürüm ve aynı mod profiliyle yapılan olağan bir oturuma göre değerlendir. Yalnız ilgili özet bilgileri not al.
+
+Sınır • JVM, JIT derleyicisi ve grafik bileşenleri özel bellek kullanabilir. Tek bir bölge türü veya bellek boyutu enjeksiyon kanıtı değildir. VMMap ikinci bir otomatik hile kararı üretmez.
+
+KAYNAK VE DOĞRULAMA
+Belge   https://learn.microsoft.com/en-us/sysinternals/downloads/vmmap
+İndirme https://download.sysinternals.com/files/VMMap.zip
+ZIP     71c9bb73f1ba63f69096cc5ab11aaad4f1969b060931f19c97f7ca6458ca1c1e
+EXE     0b3731c524e6ba716f15087d85eae7e6225b6b51d4ae2fa6c142ff1523f57046
+
+Bu araç kendi üreticisinin koşullarına tabidir. Paket içindeki lisansları koru.
+Yetkili incelemesi dışında kullanma. Tek bir işaretten hile kararı çıkarma.
