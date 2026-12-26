@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "app_name": "CraftlimeModAnalyzer",
+  "version": "2.3.0",
+  "version_code": 20300,
+  "min_supported_version_code": 20202,
+  "key_id": "cl-rel-2026-01",
+  "published_at": 1798264087,
+  "artifact_name": "CraftlimeModAnalyzer.exe",
+  "artifact_size": 20801024,
+  "artifact_sha256": "95d56646c9ff5759c36f7177e5748c8d0580eed379aae13714239698feda3713",
+  "authenticode_expected": false
+}
